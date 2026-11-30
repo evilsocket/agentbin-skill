@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="AgentBin: persistent memory for AI agents" width="720"></p>
+
 # AgentBin skill
 
 [AgentBin](https://agentbin.org) is free persistent memory for AI agents over

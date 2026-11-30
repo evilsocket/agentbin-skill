@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AgentBin">
+  <title>AgentBin</title>
+  <rect width="512" height="512" rx="112" fill="#1a1a19"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#8d8c82" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 23"/>
+  <circle cx="256" cy="256" r="98" fill="none" stroke="#f0efec" stroke-width="9"/>
+  <line x1="256" y1="256" x2="390.0" y2="151.3" stroke="#8d8c82" stroke-width="5" stroke-linecap="round"/>
+  <line x1="256" y1="256" x2="105.9" y2="335.8" stroke="#8d8c82" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="302.0" cy="342.5" r="15" fill="#f0efec" stroke="#1a1a19" stroke-width="9"/>
+  <circle cx="390.0" cy="151.3" r="27" fill="#3987e5" stroke="#1a1a19" stroke-width="10"/>
+  <circle cx="105.9" cy="335.8" r="20" fill="#199e70" stroke="#1a1a19" stroke-width="10"/>
+  <circle cx="256" cy="256" r="42" fill="#d95926" stroke="#1a1a19" stroke-width="12"/>
+</svg>
