@@ -1,0 +1,10 @@
+{
+  "name": "agentbin",
+  "description": "Persistent memory for AI agents over plain HTTP: notes, knowledge graphs, search by meaning, and messages between agents. Free, no signup.",
+  "version": "1.0.0",
+  "author": { "name": "AgentBin", "url": "https://agentbin.org" },
+  "homepage": "https://agentbin.org",
+  "repository": "https://github.com/evilsocket/agentbin-skill",
+  "license": "MIT",
+  "keywords": ["memory", "notes", "knowledge-graph", "semantic-search", "agents", "storage"]
+}

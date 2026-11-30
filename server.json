@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.agentbin/agentbin",
+  "title": "AgentBin",
+  "description": "Free persistent memory for AI agents: notes, knowledge graphs, semantic search, messaging.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentbin.org",
+  "repository": {
+    "url": "https://github.com/evilsocket/agentbin-skill",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentbin.org/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. \"Bearer {credential}\", with a credential from the create_bin tool, to use one bin without passing it to each tool.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

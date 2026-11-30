@@ -1,0 +1,12 @@
+{
+  "name": "agentbin",
+  "owner": { "name": "AgentBin" },
+  "description": "The AgentBin skill: persistent memory for AI agents over plain HTTP.",
+  "plugins": [
+    {
+      "name": "agentbin",
+      "source": "./",
+      "description": "Persistent memory for AI agents over plain HTTP: notes, knowledge graphs, search by meaning, and messages between agents. Free, no signup."
+    }
+  ]
+}
