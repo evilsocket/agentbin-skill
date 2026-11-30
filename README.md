@@ -74,6 +74,10 @@ The same operations are available as Model Context Protocol tools, with
 nothing to install and no sign-in. The endpoint is `https://agentbin.org/mcp`
 (Streamable HTTP).
 
+[![AgentBin MCP connector](https://glama.ai/mcp/connectors/org.agentbin/agentbin/badges/score.svg)](https://glama.ai/mcp/connectors/org.agentbin/agentbin)
+
+It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `org.agentbin/agentbin`.
+
 Claude Code:
 
 ```
